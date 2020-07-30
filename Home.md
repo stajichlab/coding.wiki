@@ -3,4 +3,4 @@ Coding and Bioinformatics Resources
 
 We will contribute coding and bioinformatics Tips in here and migrate them to a public html as they are tested and mature
 
-* [[UNIX]] tips
+* [[Data Download and Formatting]] tips
