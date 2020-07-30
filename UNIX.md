@@ -1,7 +1,7 @@
 # Data download
 
 Data can be downloaded one at a time using NCBI FTP, Ensembl, FungiDB etc. For example if you want to download the available Sclerotinia genomes you can go to NCBI Genomes [and search](https://www.ncbi.nlm.nih.gov/genome/?term=Sclerotinia). 
-![Sclerotinia Genome Search Page Result at NCBI](http://coding.stajichlab.io/Data_access/img/Sclerotinia_Genomes_Search.png)
+![Sclerotinia Genome Search Page Result at NCBI](https://stajichlab.github.io/coding/img/Sclerotinia_Genomes_Search.png)
 
 Clicking on the Sclerotinia sclerotia link takes you to the [NCBI genome page](https://www.ncbi.nlm.nih.gov/genome/487) for this species. 
 
@@ -9,7 +9,7 @@ Then you can navigate to the [RefSeq](https://ftp.ncbi.nlm.nih.gov/genomes/refse
 
 One link that is helpful for researchers looking to do orthology analysis or use the proteins in further study is the protein links. I download the `_translated_cds.faa.gz` file for my analyses because the gene LOCUS information is encoded in the FastA header as `[locus_tag=NAME]`. 
 
-![Sclerotinia sclerotium RefSeq file listings page](http://coding.stajichlab.io/Data_access/img/Sclerotinia_sclerotium_RefSeq.png)
+![Sclerotinia sclerotium RefSeq file listings page](https://stajichlab.github.io/coding/img/Sclerotinia_sclerotium_RefSeq.png)
 
 To download this protein file on the command line I use `curl` or `wget` like this:
 ```
